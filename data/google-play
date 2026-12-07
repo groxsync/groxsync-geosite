@@ -37,3 +37,9 @@ domain:ota-cache3.googlezip.net
 
 # Android Apps
 domain:firebaseinstallations.googleapis.com
+
+domain:play-games.googleusercontent.com
+domain:xn--ngstr-lra8j.com
+full:redirector.c.play.google.com
+regexp:^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
+regexp:^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$

@@ -28,3 +28,11 @@ domain:unrealtournament.com
 full:egdownload.fastly-edge.com
 full:epicgames-download1.akamaized.net
 full:fortnite-vod.akamaized.net
+
+domain:artstationmedia.com
+domain:artstation.com
+domain:egdownload.fastly-edge.com
+domain:fortnite-vod.akamaized.net
+regexp:^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
+regexp:^epicgames-download\d-\d+\.file\.myqcloud\.com$
+regexp:^epicgames-download\d\.akamaized\.net$

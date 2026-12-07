@@ -211,3 +211,8 @@ domain:uoherald.com
 domain:xdsummit.com
 domain:ea.tt.omtrdc.net
 domain:eaassets-a.akamaihd.net
+
+full:cloudsync-prod.s3.amazonaws.com
+full:origin-a.akamaihd.net
+full:rtm.tnt-ea.com
+full:ssl-lvlt.cdn.ea.com
