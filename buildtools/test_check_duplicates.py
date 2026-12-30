@@ -1,5 +1,7 @@
 """Проверки команды на временных категориях без обращений к сети."""
 
+import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -10,15 +12,19 @@ CHECKER = Path(__file__).with_name("check_duplicates.py").resolve()
 
 
 class DuplicateCheckTests(unittest.TestCase):
-    def check(self, **categories):
+    def check(self, *, allowed=None, **categories):
         with tempfile.TemporaryDirectory() as root:
             data = Path(root) / "data"
             data.mkdir()
+            allowlist = Path(root) / "buildtools" / "allowed_overlaps.json"
+            allowlist.parent.mkdir()
+            allowlist.write_text(json.dumps(allowed or {}), encoding="utf-8")
             for name, rules in categories.items():
                 (data / name).write_text(rules, encoding="utf-8")
             result = subprocess.run(
                 [sys.executable, "-X", "utf8", str(CHECKER)],
                 cwd=root, capture_output=True, text=True, encoding="utf-8",
+                env={**os.environ, "GITHUB_ACTIONS": "true"},
             )
             for name, rules in categories.items():
                 self.assertEqual((data / name).read_text(encoding="utf-8"), rules)
@@ -46,6 +52,7 @@ class DuplicateCheckTests(unittest.TestCase):
               "domain:api.example.org\ndomain:api.example.com @ads\n"
               "keyword:example.com\nregexp:^EXAMPLE$\nregexp:^example$\n",
             b="domain:example.com\n",
+            allowed={"domain:example.com": ["a", "b"]},
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
@@ -65,3 +72,50 @@ class DuplicateCheckTests(unittest.TestCase):
             "regexp:^one//foo$\nregexp:^one//bar$\n"
         ))
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_new_overlap_warns_without_blocking_a_release(self):
+        result = self.check(a="domain:example.org\n", b="# Комментарий\ndomain:EXAMPLE.org\n")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("::warning::", result.stdout)
+        self.assertIn("domain:example.org", result.stdout)
+        self.assertIn("data/a:1", result.stdout)
+        self.assertIn("data/b:2", result.stdout)
+
+    def test_allowed_overlap_is_specific_to_rule_and_categories(self):
+        rule = "domain:example.org"
+        allowed = {rule: ["b", "a"]}
+        result = self.check(allowed=allowed, a=rule, b=rule)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertNotIn("::warning::", result.stdout)
+        for data in (dict(a=rule, b=rule, c=rule), dict(a=rule, c=rule), dict(a=rule)):
+            with self.subTest(data=data):
+                result = self.check(allowed=allowed, **data)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertIn("::warning::", result.stdout)
+                self.assertIn(rule, result.stdout)
+
+    def test_mobile_direct_conflicts_warn_without_stopping_the_build(self):
+        for direct, first in (
+            ({"ip-checkers": "domain:ip.example.com"}, {"github": "domain:example.com"}),
+            ({"steam": "domain:game.test"}, {"youtube": "full:cdn.game.test"}),
+            ({"steam": "domain:game.test @extra"}, {"github": "domain:game.test"}),
+            ({"origin": "full:game.test"}, {"telegram": "full:game.test @extra"}),
+            ({"faceit": "full:app.game.test"}, {"category-ads": "domain:game.test"}),
+        ):
+            with self.subTest(direct=direct, first=first):
+                result = self.check(**direct, **first)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertIn("::warning::", result.stdout)
+                for category in {**direct, **first}:
+                    self.assertIn(f"data/{category}:1", result.stdout)
+
+    def test_mobile_direct_rules_distinguish_full_and_suffix(self):
+        result = self.check(steam="domain:game.example.org", github="full:example.org")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertNotIn("::warning::", result.stdout)
+
+    def test_local_duplicate_still_fails_with_an_overlap(self):
+        result = self.check(a="domain:test.org\ndomain:abc.test.org", b="domain:test.org")
+        self.assertEqual(result.returncode, 1, result.stderr)
+        self.assertIn("::warning::", result.stdout)
+        self.assertIn("data/a:2", result.stdout)

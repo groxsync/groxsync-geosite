@@ -88,6 +88,7 @@ jobs:
           mkdir -p community/data /tmp/out
 
           cp -a ./data/. community/data/
+          python3 -B buildtools/prepare_xray.py
 
           pushd community >/dev/null
           go run ./ -outputdir=/tmp/out

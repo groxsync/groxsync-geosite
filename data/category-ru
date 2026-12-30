@@ -33,6 +33,89 @@ domain:sber.world
 domain:sber.ws
 domain:sbercoin.com
 
+# Банки и платежи
+domain:akbars.ru
+domain:bspb.ru
+domain:cloudpayments.ru
+domain:domrfbank.ru
+domain:gazprompay.ru
+domain:halvacard.ru
+domain:mkb.ru
+domain:pochtabank.ru
+domain:rencredit.ru
+domain:robokassa.ru
+domain:rshb.ru
+domain:sber.ru
+domain:sberbank.ru
+domain:sovcombank.ru
+domain:tbank.ru
+domain:tinkoff.ru
+domain:tochka.com
+domain:unicredit.ru
+domain:uralsib.ru
+domain:yookassa.ru
+
+# Биржи, брокеры и инвестиционные сервисы
+domain:alfadirect.ru
+domain:aton.ru
+domain:bcs-express.ru
+domain:bcs.ru
+domain:broker.ru
+domain:cifra-broker.ru
+domain:finam.ru
+domain:smart-lab.ru
+domain:spbexchange.ru
+
+# Государственные услуги, медицина и образование
+domain:eljur.ru
+domain:gemotest.ru
+domain:gorzdrav.spb.ru
+domain:gosuslugi.tatarstan.ru
+domain:helix.ru
+domain:invitro.ru
+domain:sberhealth.ru
+domain:sferum.ru
+domain:uslugi.mosreg.ru
+
+# Магазины, объявления и поиск работы
+domain:cian.ru
+domain:citilink.ru
+domain:drom.ru
+domain:eldorado.ru
+domain:hoff.ru
+domain:o3.ru
+domain:rabota.ru
+domain:sportmaster.ru
+domain:superjob.ru
+domain:vseinstrumenti.ru
+
+# Транспорт, путешествия и доставка
+domain:bronevik.com
+domain:dpd.ru
+domain:mosmetro.ru
+domain:onetwotrip.com
+domain:ostrovok.ru
+domain:pecom.ru
+domain:pobeda.aero
+domain:sputnik8.com
+domain:uralairlines.ru
+domain:utair.ru
+domain:whoosh-bike.ru
+
+# Афиша, книги и видео
+domain:afisha.ru
+domain:amediateka.ru
+domain:kassir.ru
+domain:litres.ru
+domain:mts-live.ru
+domain:start.ru
+
+# Связь, справочники и инфраструктура сервисов
+domain:flamp.ru
+domain:rostelecom.ru
+domain:vk.team
+domain:yandex.st
+
 # -----------------------------------------------------------
 # CBR Official Bank Website (10.03.2026 Snapshot)
 # -----------------------------------------------------------
