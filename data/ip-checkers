@@ -262,7 +262,6 @@ full:speed.cloudflare.com
 domain:ja3er.com
 domain:tls.peet.ws
 domain:tlsfingerprint.io
-domain:client.tlsfingerprint.io
 
 # ---- Tor / anonymity network checks ----
 full:check.torproject.org

@@ -73,8 +73,6 @@ domain:web-instagram.net
 domain:wwwinstagram.com
 
 # Ads/tracking
-domain:graph.instagram.com
-domain:graph-fallback.instagram.com
 
 # Facebook
 domain:aboutfacebook.com
@@ -476,9 +474,7 @@ domain:workplaceusecases.com
 full:fbcdn-a.akamaihd.net
 
 # Ads/tracking
-domain:analytics.facebook.com
 domain:facebookads.com
-domain:pixel.facebook.com
 
 domain:accountkit.com
 domain:ai.meta.com
@@ -565,4 +561,3 @@ domain:whatsapp.org
 domain:whatsapp.tv
 domain:whatsappbrand.com
 domain:yogalayout.com
-full:developers.facebook.com

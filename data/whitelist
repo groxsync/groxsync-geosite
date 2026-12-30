@@ -11,10 +11,6 @@ domain:gov.ru
 
 # Портал Москвы
 domain:mos.ru
-domain:www.mos.ru
-domain:login.mos.ru
-domain:chat.mos.ru
-domain:static3.mos.ru
 
 # Единая биометрическая система
 domain:ebs.ru
@@ -28,11 +24,9 @@ domain:nalog.ru
 
 # Единая Россия
 domain:er.ru
-domain:cdn.er.ru
 
 # Яблоко
 domain:yabloko.ru
-domain:www.yabloko.ru
 
 # Вконтакте
 domain:vk.com
@@ -88,7 +82,6 @@ domain:yandex-net.ru
 domain:yastatic-net.ru
 domain:static-storage.net
 domain:yandex-images.clstorage.net
-domain:smartcaptcha.yandexcloud.net
 
 # Кинопоиск
 domain:kinopoisk.ru
@@ -120,7 +113,6 @@ domain:ozonru.me
 
 # X5 Group
 domain:id.x5.ru
-domain:pixel.id.x5.ru
 domain:x5m.x5.ru
 domain:observability.x5.ru
 domain:gw-fl5.x5.ru
@@ -130,18 +122,15 @@ domain:5ka-media.x5static.net
 domain:x5m-cdn.x5static.net
 domain:x5m-cdn-stage.x5static.net
 domain:catalog-images.x5static.net
-domain:homepage.5ka.ru
 
 # Апельсин
 domain:myapelsin.ru
 
 # Пятёрочка
 domain:5ka.ru
-domain:5d.5ka.ru
 
 # Перекрёсток
 domain:perekrestok.ru
-domain:www.perekrestok.ru
 
 # Впрок
 domain:vprok.ru
@@ -151,14 +140,6 @@ domain:chizhik.club
 
 # Авито
 domain:avito.ru
-domain:www.avito.ru
-domain:m.avito.ru
-domain:app.avito.ru
-domain:static.avito.ru
-domain:socket.avito.ru
-domain:cs.avito.ru
-domain:sntr.avito.ru
-domain:rt.avito.ru
 domain:www.avito.st
 domain:00.img.avito.st
 domain:10.img.avito.st
@@ -178,13 +159,6 @@ domain:youla.io
 
 # Магнит
 domain:magnit.ru
-domain:id.magnit.ru
-domain:images-foodtech.magnit.ru
-domain:event-stream-api.magnit.ru
-domain:middle-api.magnit.ru
-domain:fda.middle-api.magnit.ru
-domain:imgproxy.prod.ya.magnit.ru
-domain:magnit-api-cdn.prod.ya.magnit.ru
 
 # Дикси
 domain:dixy.ru
@@ -217,43 +191,24 @@ domain:mvideo.ru
 
 # Sokolov
 domain:sokolov.ru
-domain:static-catalog.sokolov.ru
 
 # О'Кей
 domain:okmarket.ru
 
 # Достависта
 domain:dostavista.ru
-domain:robot.dostavista.ru
 
 # Додо Пицца
 domain:dodopizza.ru
 domain:dodopizza.com
-domain:globalapi.dodopizza.com
-domain:cdn.dodostatic.net
-domain:media.dodostatic.net
-domain:frontlogger.dodois.io
-domain:mapi.dodois.io
-domain:esapi.dodois.io
-domain:pay.dodois.io
 domain:dodopizza.threads.im
 domain:mapi.dodois.ru
 
 # Самокат
 domain:samokat.ru
-domain:api.samokat.ru
-domain:core-colibri-api.samokat.ru
-domain:web-static.samokat.ru
-domain:health.samokat.ru
-domain:sting.samokat.ru
-domain:error-tracking.samokat.ru
-domain:code-push-api.samokat.ru
-domain:damcdn.samokat.ru
 
 # Купер
 domain:kuper.ru
-domain:ssp-gw.kuper.ru
-domain:imgproxy.kuper.ru
 domain:sbermarket.ru
 
 # Мегамаркет
@@ -264,20 +219,13 @@ domain:petrovich.ru
 
 # Детский мир
 domain:detmir.ru
-domain:www.detmir.ru
 domain:go.detmir.st
 
 # Вкусно и точка
 domain:vkusnoitochka.ru
-domain:mobile-api.vkusnoitochka.ru
-domain:ma-prod.cdn.vkusnoitochka.ru
 
 # Бургер Кинг
 domain:burgerkingrus.ru
-domain:edu.burgerkingrus.ru
-domain:orderapp.burgerkingrus.ru
-domain:orderapp-app-static.burgerkingrus.ru
-domain:notifier.burgerkingrus.ru
 
 # Rostic's
 domain:rostics.ru
@@ -289,8 +237,6 @@ domain:auto.ru
 
 # Lamoda
 domain:lamoda.ru
-domain:www.lamoda.ru
-domain:a.lmcdn.ru
 
 # ЦУМ
 domain:tsum.com
@@ -298,8 +244,6 @@ domain:tsum.ru
 
 # Лэтуаль (частично)
 domain:letu.ru
-domain:www.letu.ru
-domain:i.letu.ru
 
 # Циан (частично)
 domain:images.cdn-cian.ru
@@ -307,11 +251,6 @@ domain:static.cdn-cian.ru
 
 # Золотое Яблоко (частично)
 domain:goldapple.ru
-domain:api-n.goldapple.ru
-domain:ccdn.goldapple.ru
-domain:mcdn.goldapple.ru
-domain:pcdn.goldapple.ru
-domain:vcdn.goldapple.ru
 
 # Sunlight (частично)
 domain:g0.sunlight.net
@@ -327,16 +266,12 @@ domain:g9.sunlight.net
 
 # DNS
 domain:dns-shop.ru
-domain:www.dns-shop.ru
-domain:c.dns-shop.ru
-domain:mapi.dns-shop.ru
 
 # AliExpress (частично)
 domain:st.aliexpress.ru
 
 # Национальная система платёжных карт
 domain:nspk.ru
-domain:pay.mironline.ru
 
 # mirconnect.ru
 # nspk.com
@@ -346,19 +281,10 @@ domain:cbr.ru
 
 # Альфа-Банк
 domain:alfabank.ru
-domain:www.alfabank.ru
 domain:netmonet.co
 
 # ВТБ
 domain:vtb.ru
-domain:s.vtb.ru
-domain:online.vtb.ru
-domain:chat1.vtb.ru
-domain:android-mb.vtb.ru
-domain:sso-app5.vtb.ru
-domain:esmdtpep.vtb.ru
-domain:async-online4.vtb.ru
-domain:headless-cms5.vtb.ru
 domain:xn--90ab2c.xn--p1ai
 domain:online.sbpvtb.ru
 domain:esmdtpep.sbpvtb.ru
@@ -373,8 +299,6 @@ domain:gazprombank.ru
 
 # ОТП Банк
 domain:otpbank.ru
-domain:www.otpbank.ru
-domain:dc.otpbank.ru
 
 # Другие поддомены otpbank.ru не в белых списках
 # Модульбанк
@@ -385,7 +309,6 @@ domain:certs.t-bank-app.ru
 
 # ЮMoney (частично)
 domain:yoomoney.ru
-domain:static.yoomoney.ru
 
 # Московская биржа
 domain:moex.com
@@ -395,8 +318,6 @@ domain:banki.ru
 
 # Кредистория
 domain:credistory.ru
-domain:esia.credistory.ru
-domain:cdn.credistory.ru
 
 # 2ГИС
 domain:2gis.ru
@@ -404,7 +325,6 @@ domain:2gis.com
 
 # Отелло
 domain:otello.ru
-domain:assets.otello.ru
 
 # Максим
 domain:taximaxim.ru
@@ -417,17 +337,6 @@ domain:grandtrain.ru
 
 # Туту
 domain:tutu.ru
-domain:www.tutu.ru
-domain:id.tutu.ru
-domain:user-api.tutu.ru
-domain:hotel.tutu.ru
-domain:frontlog.tutu.ru
-domain:main-page.tutu.ru
-domain:ux.tutu.ru
-domain:chat-widget-iframe.tutu.ru
-domain:cdn1.tu-tu.ru
-domain:cdn2.tu-tu.ru
-domain:cdn4.tu-tu.ru
 
 # Деловые линии
 domain:dellin.ru
@@ -443,20 +352,12 @@ domain:flypobeda.ru
 
 # S7
 domain:s7.ru
-domain:www.s7.ru
-domain:chat.s7.ru
-domain:portal.s7cdn.online
-domain:public.s7cdn.online
-domain:s3-portal.s7cdn.online
 
 # Делимобиль
 domain:delimobil.ru
 
 # TaxSee
 domain:taxsee.ru
-domain:cdn.taxsee.ru
-domain:chat.taxsee.ru
-domain:chatsocket.taxsee.ru
 domain:taxsee.com
 domain:taxsee.pro
 
@@ -467,7 +368,6 @@ domain:belkacar.ru
 domain:xn--d1abb2a.xn--p1ai
 
 # Парковки Санкт-Петербурга
-domain:client.crrpay.ru
 domain:parking.spb.ru
 
 # Whoosh
@@ -637,7 +537,6 @@ domain:smotrim.ru
 # Ура.ру
 domain:ura.ru
 domain:ura.news
-domain:cdn-asset.ura.news
 
 # Медси
 domain:medsi.ru
@@ -650,7 +549,6 @@ domain:emias.info
 
 # Аптека.ru
 domain:apteka.ru
-domain:static.apteka.ru
 
 # Еаптека
 domain:eapteka.ru
@@ -670,20 +568,12 @@ domain:hh.ru
 
 # hhid.ru
 domain:hhcdn.ru
-domain:img.hhcdn.ru
 domain:setka.ru
-domain:api.setka.ru
-domain:ff.setka.ru
-domain:cdn-assets.setka.ru
 domain:set.ki
 domain:unleash.internal.setka.work
 
 # Почта России
 domain:pochta.ru
-domain:www.pochta.ru
-domain:static.pochta.ru
-domain:passport.pochta.ru
-domain:chat-ct.pochta.ru
 
 # СДЭК
 domain:cdek.ru
@@ -732,15 +622,12 @@ domain:sk.ru
 
 # EnerGO
 domain:energo.app
-domain:mobile-api.energo.app
 
 # Дневник.ру
 domain:dnevnik.ru
 
 # Gismeteo (частично)
 domain:gismeteo.ru
-domain:www.gismeteo.ru
-domain:st.gismeteo.st
 
 # Движение первых
 domain:xn--90acagbhgpca7c8c7f.xn--p1ai
@@ -763,24 +650,15 @@ domain:zvuk.com
 
 # Газпром ИД
 domain:gid.ru
-domain:auth.gid.ru
-domain:app.gid.ru
-domain:static-sso.gid.ru
 
 # UX Feedback (частично)
 domain:uxfeedback.ru
-domain:widget.uxfeedback.ru
-domain:cdn.uxfeedback.ru
-domain:cdn3.uxfeedback.ru
 
 # Умный дом, Уфанет
 domain:dom.ufanet.ru
 
 # Kaspersky
 domain:kaspersky.com
-domain:www.kaspersky.com
-domain:my.kaspersky.com
-domain:ds.kaspersky.com
 domain:ksn-ca-geo.kaspersky-labs.com
 domain:ksn-ml-geo.kaspersky-labs.com
 domain:ksn-cinfo-geo.kaspersky-labs.com
@@ -789,12 +667,6 @@ domain:ksn-cinfo-geo.kaspersky-labs.com
 domain:cikrf.ru
 domain:government.ru
 domain:kremlin.ru
-domain:elections.gosuslugi.ru
-domain:esia.gosuslugi.ru
-domain:lk.gosuslugi.ru
-domain:max.gosuslugi.ru
-domain:sfd.gosuslugi.ru
-domain:www.gosuslugi.ru
 domain:mironline.ru
 domain:mirconnect.ru
 domain:cbrpay.ru
@@ -816,9 +688,6 @@ domain:cdn-tinkoff.ru
 domain:cdn.t-bank-app.ru
 domain:acdn.t-bank-app.ru
 domain:certs.t-bank-app.su
-domain:sso-forms-prod.t-static.ru
-domain:fingerprint.t-static.ru
-domain:mf-platform-production.t-static.ru
 domain:lmcdn.ru
 domain:s7cdn.online
 domain:crrpay.ru

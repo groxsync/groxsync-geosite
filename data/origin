@@ -1,12 +1,10 @@
 #Origin
-domain:dawngate.com
 domain:eastore.com
 domain:lordofultima.com
 domain:origin.com
 domain:origin.tv
 domain:cloudsync-prod.s3.amazonaws.com
 domain:origin-a.akamaihd.net
-domain:rtm.tnt-ea.com
 domain:ssl-lvlt.cdn.ea.com
 
 # EA
@@ -17,7 +15,6 @@ domain:bejewled-stars.com
 domain:bejeweledstars.com
 domain:capitalgames.com
 domain:chillingo.com
-domain:commandandconquer.com
 domain:conquerwithcharacter.com
 domain:crysis.jp
 domain:dawngate.com
@@ -59,15 +56,11 @@ domain:playapex.com
 domain:pogo.com
 domain:pogobeta.com
 domain:popcap.com
-domain:projectapex.com
-domain:pvzheroes.com
-domain:spearhead.kr
 domain:speedhunters.com
 domain:spore.com
 domain:ssx3.com
 domain:starwarsbattlefront.com
 domain:starwarsbattlefront2.com
-domain:tiberiumalliances.com
 domain:tiburon.com
 domain:tnt-ea.com
 domain:ultimaforever.com
@@ -211,8 +204,3 @@ domain:uoherald.com
 domain:xdsummit.com
 domain:ea.tt.omtrdc.net
 domain:eaassets-a.akamaihd.net
-
-full:cloudsync-prod.s3.amazonaws.com
-full:origin-a.akamaihd.net
-full:rtm.tnt-ea.com
-full:ssl-lvlt.cdn.ea.com
